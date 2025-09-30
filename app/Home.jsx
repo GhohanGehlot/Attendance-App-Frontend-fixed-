@@ -1,4 +1,4 @@
-import { Modal, Pressable, SafeAreaView, Text, TextInput, View } from "react-native";
+import { Modal, Pressable, Text, TextInput, View } from "react-native";
 import AttendanceBox from "../components/AttendanceBox";
 import { ScrollView } from "react-native-gesture-handler";
 import AddButton from "../components/floatingAdd";
@@ -25,19 +25,19 @@ export default function Home(){
      setModalVisible(false);
      setSubject(subjectName);
      setSubjectName(''); 
-      console.log(subjects) 
+    
      
 
      for( let i = 0 ; i < subjects.length ; i++){
      
-      console.log(subjects[i].id);
+    
       avgAttendance(subjects[i].id);
       
      }
   }
 
     return(
-      <SafeAreaView style={{ flex: 1 }}>
+      <View style={{ flex: 1 }}>
 
           <Modal
             visible={modalVisible}
@@ -74,7 +74,7 @@ export default function Home(){
         </ScrollView>
         <AddButton onPress={() => {setModalVisible(!modalVisible);}}/>
       </View>
-    </SafeAreaView>
+    </View>
     );
 
 }
