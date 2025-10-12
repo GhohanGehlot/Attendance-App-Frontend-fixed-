@@ -170,7 +170,7 @@ export const useStore = create(
         const { present, absent } = tracker;
         const total = present + absent;
         if (total === 0) return 0;
-        return Math.round((present / total) * 100); 
+        return parseFloat(( (present / total) * 100).toFixed(1)); 
       },
 
       // overall average across all subjects (returns number with one decimal)

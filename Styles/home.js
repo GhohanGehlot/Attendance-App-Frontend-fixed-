@@ -2,126 +2,220 @@ import { StyleSheet } from "react-native";
 
 export const styles = StyleSheet.create({
   attendanceBox: {
-    backgroundColor: "white",
+    backgroundColor: "rgba(255, 255, 255, 0.08)",
     padding: 20,
-    marginVertical: 10,
-    marginHorizontal: 20,
+    marginVertical: 8,
+    marginHorizontal: 16,
     borderWidth: 1,
-    borderColor: "#ddd",
-    borderRadius: 15,
+    borderColor: "rgba(255, 255, 255, 0.12)",
+    borderRadius: 20,
     flexDirection: "row",
-    justifyContent: "space-between", // 🔥 proper spacing
+    justifyContent: "space-between",
     alignItems: "center",
     shadowColor: "#000",
-    shadowOffset: { width: 0, height: 2 },
-    shadowOpacity: 0.1,
-    shadowRadius: 4,
-    elevation: 3, // Android shadow
+    shadowOffset: { width: 0, height: 8 },
+    shadowOpacity: 0.3,
+    shadowRadius: 12,
+    elevation: 8,
+    overflow: "hidden",
   },
 
   attendanceText: {
-    fontSize: 18,
-    fontWeight: "500",
-    color: "#333",
+    fontSize: 17,
+    fontWeight: "600",
+    color: "#ffffff",
+    letterSpacing: 0.3,
   },
 
   attendancePercPositive: {
-    fontSize: 18,
-    fontWeight: "bold",
-    color: "#4CAF50", 
+    fontSize: 22,
+    fontWeight: "800",
+    color: "#10b981",
+    letterSpacing: -0.5,
   },
 
   attendancePercNegative: {
-    fontSize: 18,
-    fontWeight: "bold",
-    color: "red",
+    fontSize: 22,
+    fontWeight: "800",
+    color: "#ef4444",
+    letterSpacing: -0.5,
   },
 
   rightSection: {
     flexDirection: "row",
     alignItems: "center",
+    gap: 12,
   },
+
   fab: {
-  position: "absolute",
-  bottom: 30,   
-  right: 30,    // distance from right
-  width: 60,
-  height: 60,
-  borderRadius: 30, // makes it a circle
-  backgroundColor: "#4CAF50", // green button
-  justifyContent: "center",
-  alignItems: "center",
-  shadowColor: "#000",
-  shadowOffset: { width: 0, height: 3 },
-  shadowOpacity: 0.3,
-  shadowRadius: 4,
-  elevation: 6, // Android shadow
-},
+    position: "absolute",
+    bottom: 30,
+    right: 30,
+    width: 64,
+    height: 64,
+    borderRadius: 32,
+    backgroundColor: "#6366f1",
+    justifyContent: "center",
+    alignItems: "center",
+    shadowColor: "#6366f1",
+    shadowOffset: { width: 0, height: 8 },
+    shadowOpacity: 0.5,
+    shadowRadius: 16,
+    elevation: 12,
+  },
 
-fabText: {
-  fontSize: 30,
-  color: "white",
-  fontWeight: "bold",
-  marginTop: -2, // centers "+" nicely
-},
+  fabText: {
+    fontSize: 32,
+    color: "white",
+    fontWeight: "700",
+    marginTop: -2,
+  },
 
-modalWrapper: {
-  flex: 1,
-  justifyContent: "center",  // centers vertically
-  alignItems: "center",      // centers horizontally
-  backgroundColor: "rgba(0,0,0,0.5)", // dim background
-},
+  modalWrapper: {
+    flex: 1,
+    justifyContent: "center",
+    alignItems: "center",
+    backgroundColor: "rgba(0, 0, 0, 0.8)",
+  },
 
-modalContent: {
-  width: "80%",
-  backgroundColor: "white",
-  padding: 20,
-  borderRadius: 15,
-  alignItems: "center",
-  shadowColor: "#000",
-  shadowOffset: { width: 0, height: 2 },
-  shadowOpacity: 0.25,
-  shadowRadius: 4,
-  elevation: 5,
-},
+  modalContent: {
+    width: "85%",
+    backgroundColor: "rgba(30, 30, 35, 0.98)",
+    padding: 28,
+    borderRadius: 24,
+    alignItems: "center",
+    shadowColor: "#000",
+    shadowOffset: { width: 0, height: 16 },
+    shadowOpacity: 0.4,
+    shadowRadius: 24,
+    elevation: 15,
+    borderWidth: 1,
+    borderColor: "rgba(255, 255, 255, 0.1)",
+  },
 
-modalTitle: {
-  fontSize: 20,
-  fontWeight: "bold",
-  marginBottom: 15,
-},
+  modalTitle: {
+    fontSize: 26,
+    fontWeight: "800",
+    marginBottom: 24,
+    color: "#ffffff",
+    letterSpacing: -0.5,
+  },
 
-input: {
-  width: "100%",
-  borderWidth: 1,
-  borderColor: "#ddd",
-  borderRadius: 10,
-  padding: 10,
-  marginBottom: 20,
-},
+  input: {
+    width: "100%",
+    borderWidth: 1.5,
+    borderColor: "rgba(255, 255, 255, 0.15)",
+    borderRadius: 16,
+    padding: 16,
+    marginBottom: 24,
+    fontSize: 16,
+    color: "#ffffff",
+    backgroundColor: "rgba(255, 255, 255, 0.05)",
+    fontWeight: "500",
+  },
 
-submitBtn: {
-  backgroundColor: "#4CAF50",
-  paddingVertical: 12,
-  paddingHorizontal: 25,
-  borderRadius: 10,
-},
+  submitBtn: {
+    backgroundColor: "#6366f1",
+    paddingVertical: 16,
+    paddingHorizontal: 40,
+    borderRadius: 16,
+    width: "100%",
+    shadowColor: "#6366f1",
+    shadowOffset: { width: 0, height: 6 },
+    shadowOpacity: 0.4,
+    shadowRadius: 12,
+    elevation: 8,
+  },
 
-submitText: {
-  color: "white",
-  fontSize: 16,
-  fontWeight: "bold",
-},
+  submitText: {
+    color: "white",
+    fontSize: 17,
+    fontWeight: "700",
+    textAlign: "center",
+    letterSpacing: 0.5,
+  },
 
-deleteButton : {
-  backgroundColor: "red",
-      paddingHorizontal: 12,
-        paddingVertical: 6,
-       borderRadius: 6,
-        alignItems: "center",
-            justifyContent: "center",
-}
+  deleteButton: {
+    backgroundColor: "#ef4444",
+    paddingHorizontal: 14,
+    paddingVertical: 8,
+    borderRadius: 10,
+    alignItems: "center",
+    justifyContent: "center",
+    shadowColor: "#ef4444",
+    shadowOffset: { width: 0, height: 4 },
+    shadowOpacity: 0.3,
+    shadowRadius: 8,
+    elevation: 6,
+  },
 
+  // Delete Confirmation Modal Styles
+  deleteModalOverlay: {
+    flex: 1,
+    backgroundColor: "rgba(0, 0, 0, 0.7)",
+    justifyContent: "center",
+    alignItems: "center",
+  },
+  deleteModalContent: {
+    backgroundColor: "rgba(30, 30, 35, 0.98)",
+    borderRadius: 20,
+    padding: 24,
+    width: "85%",
+    maxWidth: 400,
+    shadowColor: "#000",
+    shadowOffset: { width: 0, height: 12 },
+    shadowOpacity: 0.4,
+    shadowRadius: 16,
+    elevation: 10,
+    borderWidth: 1,
+    borderColor: "rgba(255, 255, 255, 0.1)",
+  },
+  deleteModalTitle: {
+    fontSize: 22,
+    fontWeight: "800",
+    marginBottom: 12,
+    color: "#ffffff",
+    letterSpacing: -0.3,
+  },
+  deleteModalMessage: {
+    fontSize: 16,
+    marginBottom: 24,
+    color: "rgba(255, 255, 255, 0.7)",
+    lineHeight: 22,
+  },
+  deleteModalButtons: {
+    flexDirection: "row",
+    justifyContent: "space-between",
+    gap: 12,
+  },
+  deleteModalButton: {
+    flex: 1,
+    paddingVertical: 14,
+    paddingHorizontal: 16,
+    borderRadius: 12,
+    alignItems: "center",
+  },
+  deleteCancelButton: {
+    backgroundColor: "rgba(255, 255, 255, 0.1)",
+    borderWidth: 1,
+    borderColor: "rgba(255, 255, 255, 0.2)",
+  },
+  deleteConfirmButton: {
+    backgroundColor: "#ef4444",
+    shadowColor: "#ef4444",
+    shadowOffset: { width: 0, height: 4 },
+    shadowOpacity: 0.3,
+    shadowRadius: 8,
+    elevation: 6,
+  },
+  deleteCancelButtonText: {
+    color: "#ffffff",
+    fontWeight: "700",
+    fontSize: 16,
+  },
+  deleteConfirmButtonText: {
+    color: "white",
+    fontWeight: "700",
+    fontSize: 16,
+  },
 });
-
-
